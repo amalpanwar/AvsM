@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T18:45:15.193369Z",
+  "updatedAt": "2026-11-28T21:47:32.723909Z",
   "source": "football-data.org",
   "fixtures": [
     {
@@ -1390,7 +1390,7 @@
       "kickoff": "2026-11-28T17:30:00Z",
       "home": "Ipswich",
       "away": "Aston Villa",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "source": "football-data.org",
       "sourceMatchId": 560653
     },

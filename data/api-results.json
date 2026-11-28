@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T18:45:15.192212Z",
+  "updatedAt": "2026-11-28T21:47:32.722752Z",
   "source": "football-data.org,native-stats.org",
   "results": [
     {
@@ -1761,6 +1761,22 @@
       "source": "football-data.org",
       "sourceMatchId": 560648,
       "settledAt": "2026-11-21T19:50:05.590767Z"
+    },
+    {
+      "id": "epl2026-116",
+      "season": "2026/27",
+      "gameweek": 12,
+      "sequence": 116,
+      "kickoff": "2026-11-28T17:30:00Z",
+      "home": "Ipswich",
+      "away": "Aston Villa",
+      "score": {
+        "home": 2,
+        "away": 2
+      },
+      "source": "football-data.org",
+      "sourceMatchId": 560653,
+      "settledAt": "2026-11-28T21:47:30.127270Z"
     },
     {
       "id": "epl2026-117",
