@@ -1,6 +1,6 @@
 window.AVSM_DATA = {
-  "generatedAt": "2026-11-28T21:47:32.857615Z",
-  "predictionStartsAt": "2026-11-28T21:47:32.822329Z",
+  "generatedAt": "2026-11-29T12:03:34.767267Z",
+  "predictionStartsAt": "2026-11-29T12:03:34.732925Z",
   "oddsUpdatedAt": "2026-11-24T14:03:58.861274Z",
   "upcomingGameweek": 12,
   "sourceFiles": {
@@ -19,8 +19,8 @@ window.AVSM_DATA = {
     "priorSeasonWeight": 1.0,
     "currentSeasonWeight": 3.0,
     "recencyHalfLifeDays": 180.0,
-    "priorSeasonEffectiveWeight": 112.6868,
-    "currentSeasonEffectiveWeight": 281.1013,
+    "priorSeasonEffectiveWeight": 112.4291,
+    "currentSeasonEffectiveWeight": 280.4586,
     "neutralPriorMatches": 4.0,
     "maxGoals": 8,
     "pintThresholds": {
@@ -29,28 +29,6 @@ window.AVSM_DATA = {
     }
   },
   "fixtures": [
-    {
-      "id": "epl2026-114",
-      "season": "2026/27",
-      "gameweek": 12,
-      "sequence": 114,
-      "kickoff": "2026-11-29T12:00:00Z",
-      "location": "Hill Dickinson Stadium",
-      "home": "Everton",
-      "away": "Liverpool",
-      "firstPicker": "M",
-      "homePints": 2,
-      "awayPints": 1,
-      "homeProbability": 0.256244,
-      "drawProbability": 0.233574,
-      "awayProbability": 0.510182,
-      "homeOdds": 3.903,
-      "drawOdds": 4.281,
-      "awayOdds": 1.96,
-      "status": "open",
-      "score": null,
-      "pintsLockedAt": "2026-11-24T14:03:58.861274Z"
-    },
     {
       "id": "epl2026-112",
       "season": "2026/27",
@@ -3125,6 +3103,29 @@ window.AVSM_DATA = {
         "away": 2
       },
       "resultSource": "football-data.org",
+      "pintsLockedAt": "2026-11-24T14:03:58.861274Z"
+    },
+    {
+      "id": "epl2026-114",
+      "season": "2026/27",
+      "gameweek": 12,
+      "sequence": 114,
+      "kickoff": "2026-11-29T12:00:00Z",
+      "location": "Hill Dickinson Stadium",
+      "home": "Everton",
+      "away": "Liverpool",
+      "firstPicker": "M",
+      "homePints": 2,
+      "awayPints": 1,
+      "homeProbability": 0.256244,
+      "drawProbability": 0.233574,
+      "awayProbability": 0.510182,
+      "homeOdds": 3.903,
+      "drawOdds": 4.281,
+      "awayOdds": 1.96,
+      "status": "awaiting",
+      "score": null,
+      "resultSource": null,
       "pintsLockedAt": "2026-11-24T14:03:58.861274Z"
     }
   ]
