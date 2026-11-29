@@ -1,6 +1,6 @@
 window.AVSM_DATA = {
-  "generatedAt": "2026-11-29T16:51:29.894099Z",
-  "predictionStartsAt": "2026-11-29T16:51:29.844986Z",
+  "generatedAt": "2026-11-29T20:37:18.307973Z",
+  "predictionStartsAt": "2026-11-29T20:37:18.268960Z",
   "oddsUpdatedAt": "2026-11-29T16:51:29.844986Z",
   "upcomingGameweek": 13,
   "sourceFiles": {
@@ -12,15 +12,15 @@ window.AVSM_DATA = {
   },
   "model": {
     "version": "recency-weighted-poisson-completed-history-v3",
-    "leagueHomeGoals": 1.5826,
-    "leagueAwayGoals": 1.2025,
+    "leagueHomeGoals": 1.557,
+    "leagueAwayGoals": 1.2301,
     "priorSeasonMatches": 380,
-    "currentSeasonMatches": 114,
+    "currentSeasonMatches": 120,
     "priorSeasonWeight": 1.0,
     "currentSeasonWeight": 3.0,
     "recencyHalfLifeDays": 180.0,
-    "priorSeasonEffectiveWeight": 112.3426,
-    "currentSeasonEffectiveWeight": 280.2427,
+    "priorSeasonEffectiveWeight": 112.2748,
+    "currentSeasonEffectiveWeight": 298.0548,
     "neutralPriorMatches": 4.0,
     "maxGoals": 8,
     "pintThresholds": {
@@ -3233,9 +3233,12 @@ window.AVSM_DATA = {
       "homeOdds": 3.903,
       "drawOdds": 4.281,
       "awayOdds": 1.96,
-      "status": "awaiting",
-      "score": null,
-      "resultSource": null,
+      "status": "recorded",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "resultSource": "football-data.org",
       "pintsLockedAt": "2026-11-24T14:03:58.861274Z"
     },
     {
@@ -3256,9 +3259,12 @@ window.AVSM_DATA = {
       "homeOdds": 1.284,
       "drawOdds": 6.762,
       "awayOdds": 13.659,
-      "status": "awaiting",
-      "score": null,
-      "resultSource": null,
+      "status": "recorded",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "resultSource": "football-data.org",
       "pintsLockedAt": "2026-11-24T14:03:58.861274Z"
     },
     {
@@ -3279,9 +3285,12 @@ window.AVSM_DATA = {
       "homeOdds": 3.474,
       "drawOdds": 3.764,
       "awayOdds": 2.24,
-      "status": "awaiting",
-      "score": null,
-      "resultSource": null,
+      "status": "recorded",
+      "score": {
+        "home": 2,
+        "away": 3
+      },
+      "resultSource": "football-data.org",
       "pintsLockedAt": "2026-11-24T14:03:58.861274Z"
     },
     {
@@ -3302,9 +3311,12 @@ window.AVSM_DATA = {
       "homeOdds": 2.85,
       "drawOdds": 4.457,
       "awayOdds": 2.354,
-      "status": "awaiting",
-      "score": null,
-      "resultSource": null,
+      "status": "recorded",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "resultSource": "football-data.org",
       "pintsLockedAt": "2026-11-24T14:03:58.861274Z"
     },
     {
@@ -3325,9 +3337,12 @@ window.AVSM_DATA = {
       "homeOdds": 3.718,
       "drawOdds": 2.524,
       "awayOdds": 2.986,
-      "status": "awaiting",
-      "score": null,
-      "resultSource": null,
+      "status": "recorded",
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "resultSource": "football-data.org",
       "pintsLockedAt": "2026-11-24T14:03:58.861274Z"
     },
     {
@@ -3348,9 +3363,12 @@ window.AVSM_DATA = {
       "homeOdds": 1.857,
       "drawOdds": 3.917,
       "awayOdds": 4.85,
-      "status": "awaiting",
-      "score": null,
-      "resultSource": null,
+      "status": "recorded",
+      "score": {
+        "home": 2,
+        "away": 2
+      },
+      "resultSource": "football-data.org",
       "pintsLockedAt": "2026-11-24T14:03:58.861274Z"
     }
   ]

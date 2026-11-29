@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T21:47:32.722752Z",
+  "updatedAt": "2026-11-29T20:37:18.161630Z",
   "source": "football-data.org,native-stats.org",
   "results": [
     {
@@ -1763,6 +1763,86 @@
       "settledAt": "2026-11-21T19:50:05.590767Z"
     },
     {
+      "id": "epl2026-111",
+      "season": "2026/27",
+      "gameweek": 12,
+      "sequence": 111,
+      "kickoff": "2026-11-29T16:30:00Z",
+      "home": "Arsenal",
+      "away": "Man City",
+      "score": {
+        "home": 2,
+        "away": 2
+      },
+      "source": "football-data.org",
+      "sourceMatchId": 560654,
+      "settledAt": "2026-11-29T20:37:16.096164Z"
+    },
+    {
+      "id": "epl2026-112",
+      "season": "2026/27",
+      "gameweek": 12,
+      "sequence": 112,
+      "kickoff": "2026-11-29T14:05:00Z",
+      "home": "Brighton",
+      "away": "Newcastle",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "source": "football-data.org",
+      "sourceMatchId": 560659,
+      "settledAt": "2026-11-29T20:37:16.096164Z"
+    },
+    {
+      "id": "epl2026-113",
+      "season": "2026/27",
+      "gameweek": 12,
+      "sequence": 113,
+      "kickoff": "2026-11-29T14:05:00Z",
+      "home": "Crystal Palace",
+      "away": "Hull",
+      "score": {
+        "home": 2,
+        "away": 3
+      },
+      "source": "football-data.org",
+      "sourceMatchId": 560661,
+      "settledAt": "2026-11-29T20:37:16.096164Z"
+    },
+    {
+      "id": "epl2026-114",
+      "season": "2026/27",
+      "gameweek": 12,
+      "sequence": 114,
+      "kickoff": "2026-11-29T12:00:00Z",
+      "home": "Everton",
+      "away": "Liverpool",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "source": "football-data.org",
+      "sourceMatchId": 560656,
+      "settledAt": "2026-11-29T20:37:16.096164Z"
+    },
+    {
+      "id": "epl2026-115",
+      "season": "2026/27",
+      "gameweek": 12,
+      "sequence": 115,
+      "kickoff": "2026-11-29T14:05:00Z",
+      "home": "Fulham",
+      "away": "Bournemouth",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "source": "football-data.org",
+      "sourceMatchId": 560657,
+      "settledAt": "2026-11-29T20:37:16.096164Z"
+    },
+    {
       "id": "epl2026-116",
       "season": "2026/27",
       "gameweek": 12,
@@ -1825,6 +1905,22 @@
       "source": "football-data.org",
       "sourceMatchId": 560658,
       "settledAt": "2026-11-28T02:34:20.492927Z"
+    },
+    {
+      "id": "epl2026-120",
+      "season": "2026/27",
+      "gameweek": 12,
+      "sequence": 120,
+      "kickoff": "2026-11-29T14:05:00Z",
+      "home": "Sunderland",
+      "away": "Spurs",
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "source": "football-data.org",
+      "sourceMatchId": 560660,
+      "settledAt": "2026-11-29T20:37:16.096164Z"
     }
   ]
 }
