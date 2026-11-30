@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T23:01:44.291466Z",
+  "updatedAt": "2026-11-30T02:14:26.140057Z",
   "source": "football-data.org",
   "fixtures": [
     {
@@ -1390,7 +1390,7 @@
       "kickoff": "2026-11-28T17:30:00Z",
       "home": "Ipswich",
       "away": "Aston Villa",
-      "status": "TIMED",
+      "status": "FINISHED",
       "source": "football-data.org",
       "sourceMatchId": 560653
     },
@@ -1402,7 +1402,7 @@
       "kickoff": "2026-11-28T15:00:00Z",
       "home": "Leeds",
       "away": "Coventry",
-      "status": "TIMED",
+      "status": "FINISHED",
       "source": "football-data.org",
       "sourceMatchId": 560652
     },
@@ -1414,7 +1414,7 @@
       "kickoff": "2026-11-28T15:00:00Z",
       "home": "Man Utd",
       "away": "Brentford",
-      "status": "TIMED",
+      "status": "FINISHED",
       "source": "football-data.org",
       "sourceMatchId": 560655
     },
