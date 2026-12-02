@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T02:14:26.140057Z",
+  "updatedAt": "2026-12-02T01:53:25.385182Z",
   "source": "football-data.org",
   "fixtures": [
     {
@@ -1498,7 +1498,7 @@
       "kickoff": "2026-12-01T20:00:00Z",
       "home": "Coventry",
       "away": "Ipswich",
-      "status": "TIMED",
+      "status": "FINISHED",
       "source": "football-data.org",
       "sourceMatchId": 560668
     },

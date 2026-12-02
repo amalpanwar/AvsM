@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T20:37:18.161630Z",
+  "updatedAt": "2026-12-02T01:53:25.333929Z",
   "source": "football-data.org,native-stats.org",
   "results": [
     {
@@ -1921,6 +1921,22 @@
       "source": "football-data.org",
       "sourceMatchId": 560660,
       "settledAt": "2026-11-29T20:37:16.096164Z"
+    },
+    {
+      "id": "epl2026-125",
+      "season": "2026/27",
+      "gameweek": 13,
+      "sequence": 125,
+      "kickoff": "2026-12-01T20:00:00Z",
+      "home": "Coventry",
+      "away": "Ipswich",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "source": "football-data.org",
+      "sourceMatchId": 560668,
+      "settledAt": "2026-12-02T01:53:23.411523Z"
     }
   ]
 }
