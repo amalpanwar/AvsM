@@ -1,6 +1,6 @@
 window.AVSM_DATA = {
-  "generatedAt": "2026-12-03T00:11:53.753533Z",
-  "predictionStartsAt": "2026-12-03T00:11:53.717616Z",
+  "generatedAt": "2026-12-03T18:17:06.865520Z",
+  "predictionStartsAt": "2026-12-03T18:17:06.817907Z",
   "oddsUpdatedAt": "2026-12-01T21:44:27.113841Z",
   "upcomingGameweek": 13,
   "sourceFiles": {
@@ -19,8 +19,8 @@ window.AVSM_DATA = {
     "priorSeasonWeight": 1.0,
     "currentSeasonWeight": 3.0,
     "recencyHalfLifeDays": 180.0,
-    "priorSeasonEffectiveWeight": 110.9215,
-    "currentSeasonEffectiveWeight": 321.4322,
+    "priorSeasonEffectiveWeight": 110.6001,
+    "currentSeasonEffectiveWeight": 320.5007,
     "neutralPriorMatches": 4.0,
     "maxGoals": 8,
     "pintThresholds": {
