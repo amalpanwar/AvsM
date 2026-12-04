@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T00:11:53.620418Z",
+  "updatedAt": "2026-12-04T01:23:11.666210Z",
   "source": "football-data.org,native-stats.org",
   "results": [
     {
@@ -2065,6 +2065,22 @@
       "source": "football-data.org",
       "sourceMatchId": 560670,
       "settledAt": "2026-12-03T00:11:51.824664Z"
+    },
+    {
+      "id": "epl2026-130",
+      "season": "2026/27",
+      "gameweek": 13,
+      "sequence": 130,
+      "kickoff": "2026-12-03T20:00:00Z",
+      "home": "Spurs",
+      "away": "Fulham",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "source": "football-data.org",
+      "sourceMatchId": 560662,
+      "settledAt": "2026-12-04T01:23:09.231119Z"
     }
   ]
 }
