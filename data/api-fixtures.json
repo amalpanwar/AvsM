@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T01:23:11.667844Z",
+  "updatedAt": "2026-12-05T18:48:31.347549Z",
   "source": "football-data.org",
   "fixtures": [
     {
@@ -1570,7 +1570,7 @@
       "kickoff": "2026-12-05T15:00:00Z",
       "home": "Bournemouth",
       "away": "Hull",
-      "status": "TIMED",
+      "status": "FINISHED",
       "source": "football-data.org",
       "sourceMatchId": 560678
     },
@@ -1582,7 +1582,7 @@
       "kickoff": "2026-12-05T15:00:00Z",
       "home": "Aston Villa",
       "away": "Crystal Palace",
-      "status": "TIMED",
+      "status": "FINISHED",
       "source": "football-data.org",
       "sourceMatchId": 560679
     },
@@ -1606,7 +1606,7 @@
       "kickoff": "2026-12-05T12:30:00Z",
       "home": "Chelsea",
       "away": "Liverpool",
-      "status": "TIMED",
+      "status": "FINISHED",
       "source": "football-data.org",
       "sourceMatchId": 560676
     },
@@ -1630,7 +1630,7 @@
       "kickoff": "2026-12-05T15:00:00Z",
       "home": "Leeds",
       "away": "Ipswich",
-      "status": "TIMED",
+      "status": "FINISHED",
       "source": "football-data.org",
       "sourceMatchId": 560674
     },
@@ -1639,10 +1639,10 @@
       "season": "2026/27",
       "gameweek": 14,
       "sequence": 137,
-      "kickoff": "2026-12-05T15:00:00Z",
+      "kickoff": "2026-12-05T16:35:00Z",
       "home": "Man Utd",
       "away": "Coventry",
-      "status": "TIMED",
+      "status": "FINISHED",
       "source": "football-data.org",
       "sourceMatchId": 560673
     },
@@ -1666,7 +1666,7 @@
       "kickoff": "2026-12-05T17:30:00Z",
       "home": "Nott'm Forest",
       "away": "Brighton",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "source": "football-data.org",
       "sourceMatchId": 560680
     },

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T01:23:11.666210Z",
+  "updatedAt": "2026-12-05T18:48:31.345969Z",
   "source": "football-data.org,native-stats.org",
   "results": [
     {
@@ -2081,6 +2081,86 @@
       "source": "football-data.org",
       "sourceMatchId": 560662,
       "settledAt": "2026-12-04T01:23:09.231119Z"
+    },
+    {
+      "id": "epl2026-131",
+      "season": "2026/27",
+      "gameweek": 14,
+      "sequence": 131,
+      "kickoff": "2026-12-05T15:00:00Z",
+      "home": "Bournemouth",
+      "away": "Hull",
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "source": "football-data.org",
+      "sourceMatchId": 560678,
+      "settledAt": "2026-12-05T18:48:29.492719Z"
+    },
+    {
+      "id": "epl2026-132",
+      "season": "2026/27",
+      "gameweek": 14,
+      "sequence": 132,
+      "kickoff": "2026-12-05T15:00:00Z",
+      "home": "Aston Villa",
+      "away": "Crystal Palace",
+      "score": {
+        "home": 3,
+        "away": 3
+      },
+      "source": "football-data.org",
+      "sourceMatchId": 560679,
+      "settledAt": "2026-12-05T18:48:29.492719Z"
+    },
+    {
+      "id": "epl2026-134",
+      "season": "2026/27",
+      "gameweek": 14,
+      "sequence": 134,
+      "kickoff": "2026-12-05T12:30:00Z",
+      "home": "Chelsea",
+      "away": "Liverpool",
+      "score": {
+        "home": 3,
+        "away": 0
+      },
+      "source": "football-data.org",
+      "sourceMatchId": 560676,
+      "settledAt": "2026-12-05T18:48:29.492719Z"
+    },
+    {
+      "id": "epl2026-136",
+      "season": "2026/27",
+      "gameweek": 14,
+      "sequence": 136,
+      "kickoff": "2026-12-05T15:00:00Z",
+      "home": "Leeds",
+      "away": "Ipswich",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "source": "football-data.org",
+      "sourceMatchId": 560674,
+      "settledAt": "2026-12-05T18:48:29.492719Z"
+    },
+    {
+      "id": "epl2026-137",
+      "season": "2026/27",
+      "gameweek": 14,
+      "sequence": 137,
+      "kickoff": "2026-12-05T16:35:00Z",
+      "home": "Man Utd",
+      "away": "Coventry",
+      "score": {
+        "home": 3,
+        "away": 1
+      },
+      "source": "football-data.org",
+      "sourceMatchId": 560673,
+      "settledAt": "2026-12-05T18:48:29.492719Z"
     }
   ]
 }
