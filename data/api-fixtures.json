@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T17:56:42.059601Z",
+  "updatedAt": "2026-12-06T18:50:06.749990Z",
   "source": "football-data.org",
   "fixtures": [
     {
@@ -1678,7 +1678,7 @@
       "kickoff": "2026-12-06T16:30:00Z",
       "home": "Spurs",
       "away": "Arsenal",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "source": "football-data.org",
       "sourceMatchId": 560672
     },

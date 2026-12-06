@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T17:56:42.058215Z",
+  "updatedAt": "2026-12-06T18:50:06.748613Z",
   "source": "football-data.org,native-stats.org",
   "results": [
     {
@@ -2225,6 +2225,22 @@
       "source": "football-data.org",
       "sourceMatchId": 560680,
       "settledAt": "2026-12-06T00:59:38.299665Z"
+    },
+    {
+      "id": "epl2026-140",
+      "season": "2026/27",
+      "gameweek": 14,
+      "sequence": 140,
+      "kickoff": "2026-12-06T16:30:00Z",
+      "home": "Spurs",
+      "away": "Arsenal",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "source": "football-data.org",
+      "sourceMatchId": 560672,
+      "settledAt": "2026-12-06T18:50:04.466429Z"
     }
   ]
 }
