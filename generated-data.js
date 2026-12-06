@@ -1,6 +1,6 @@
 window.AVSM_DATA = {
-  "generatedAt": "2026-12-05T20:13:19.315188Z",
-  "predictionStartsAt": "2026-12-05T20:13:19.288558Z",
+  "generatedAt": "2026-12-06T00:59:40.329311Z",
+  "predictionStartsAt": "2026-12-06T00:59:40.293210Z",
   "oddsUpdatedAt": "2026-12-04T01:23:11.812144Z",
   "upcomingGameweek": 14,
   "sourceFiles": {
@@ -12,15 +12,15 @@ window.AVSM_DATA = {
   },
   "model": {
     "version": "recency-weighted-poisson-completed-history-v3",
-    "leagueHomeGoals": 1.5748,
-    "leagueAwayGoals": 1.2006,
+    "leagueHomeGoals": 1.5606,
+    "leagueAwayGoals": 1.1913,
     "priorSeasonMatches": 380,
-    "currentSeasonMatches": 135,
+    "currentSeasonMatches": 137,
     "priorSeasonWeight": 1.0,
     "currentSeasonWeight": 3.0,
     "recencyHalfLifeDays": 180.0,
-    "priorSeasonEffectiveWeight": 109.7175,
-    "currentSeasonEffectiveWeight": 335.9061,
+    "priorSeasonEffectiveWeight": 109.6335,
+    "currentSeasonEffectiveWeight": 341.6437,
     "neutralPriorMatches": 4.0,
     "maxGoals": 8,
     "pintThresholds": {
@@ -3586,7 +3586,7 @@ window.AVSM_DATA = {
       "season": "2026/27",
       "gameweek": 14,
       "sequence": 137,
-      "kickoff": "2026-12-05T15:00:00Z",
+      "kickoff": "2026-12-05T16:35:00Z",
       "location": "Old Trafford",
       "home": "Man Utd",
       "away": "Coventry",
@@ -3625,9 +3625,12 @@ window.AVSM_DATA = {
       "homeOdds": 3.499,
       "drawOdds": 3.403,
       "awayOdds": 2.379,
-      "status": "awaiting",
-      "score": null,
-      "resultSource": null,
+      "status": "recorded",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "resultSource": "football-data.org",
       "pintsLockedAt": "2026-12-04T01:23:11.812144Z"
     },
     {
@@ -3648,9 +3651,12 @@ window.AVSM_DATA = {
       "homeOdds": 1.966,
       "drawOdds": 4.217,
       "awayOdds": 3.935,
-      "status": "awaiting",
-      "score": null,
-      "resultSource": null,
+      "status": "recorded",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "resultSource": "football-data.org",
       "pintsLockedAt": "2026-12-04T01:23:11.812144Z"
     }
   ]
