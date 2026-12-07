@@ -1,6 +1,6 @@
 window.AVSM_DATA = {
-  "generatedAt": "2026-12-06T18:50:06.886404Z",
-  "predictionStartsAt": "2026-12-06T18:50:06.848686Z",
+  "generatedAt": "2026-12-07T01:05:22.879951Z",
+  "predictionStartsAt": "2026-12-07T01:05:22.849354Z",
   "oddsUpdatedAt": "2026-12-06T17:56:42.157098Z",
   "upcomingGameweek": 15,
   "sourceFiles": {
@@ -19,8 +19,8 @@ window.AVSM_DATA = {
     "priorSeasonWeight": 1.0,
     "currentSeasonWeight": 3.0,
     "recencyHalfLifeDays": 180.0,
-    "priorSeasonEffectiveWeight": 109.3201,
-    "currentSeasonEffectiveWeight": 349.6614,
+    "priorSeasonEffectiveWeight": 109.2104,
+    "currentSeasonEffectiveWeight": 349.3099,
     "neutralPriorMatches": 4.0,
     "maxGoals": 8,
     "pintThresholds": {
@@ -3740,7 +3740,7 @@ window.AVSM_DATA = {
       "season": "2026/27",
       "gameweek": 14,
       "sequence": 137,
-      "kickoff": "2026-12-05T16:35:00Z",
+      "kickoff": "2026-12-05T15:00:00Z",
       "location": "Old Trafford",
       "home": "Man Utd",
       "away": "Coventry",
