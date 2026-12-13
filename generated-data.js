@@ -1,6 +1,6 @@
 window.AVSM_DATA = {
-  "generatedAt": "2026-12-13T16:05:52.449846Z",
-  "predictionStartsAt": "2026-12-13T16:05:52.402025Z",
+  "generatedAt": "2026-12-13T18:18:05.510463Z",
+  "predictionStartsAt": "2026-12-13T18:18:05.473824Z",
   "oddsUpdatedAt": "2026-12-08T14:44:54.912778Z",
   "upcomingGameweek": 15,
   "sourceFiles": {
@@ -19,8 +19,8 @@ window.AVSM_DATA = {
     "priorSeasonWeight": 1.0,
     "currentSeasonWeight": 3.0,
     "recencyHalfLifeDays": 180.0,
-    "priorSeasonEffectiveWeight": 106.4594,
-    "currentSeasonEffectiveWeight": 361.4614,
+    "priorSeasonEffectiveWeight": 106.4218,
+    "currentSeasonEffectiveWeight": 361.3336,
     "neutralPriorMatches": 4.0,
     "maxGoals": 8,
     "pintThresholds": {
@@ -29,28 +29,6 @@ window.AVSM_DATA = {
     }
   },
   "fixtures": [
-    {
-      "id": "epl2026-143",
-      "season": "2026/27",
-      "gameweek": 15,
-      "sequence": 143,
-      "kickoff": "2026-12-13T16:30:00Z",
-      "location": "Coventry Building Society Arena",
-      "home": "Coventry",
-      "away": "Aston Villa",
-      "firstPicker": "M",
-      "homePints": 1,
-      "awayPints": 1,
-      "homeProbability": 0.430393,
-      "drawProbability": 0.207933,
-      "awayProbability": 0.361674,
-      "homeOdds": 2.323,
-      "drawOdds": 4.809,
-      "awayOdds": 2.765,
-      "status": "open",
-      "score": null,
-      "pintsLockedAt": "2026-12-08T14:44:54.912778Z"
-    },
     {
       "id": "epl2026-144",
       "season": "2026/27",
@@ -3917,6 +3895,29 @@ window.AVSM_DATA = {
         "away": 2
       },
       "resultSource": "football-data.org",
+      "pintsLockedAt": "2026-12-08T14:44:54.912778Z"
+    },
+    {
+      "id": "epl2026-143",
+      "season": "2026/27",
+      "gameweek": 15,
+      "sequence": 143,
+      "kickoff": "2026-12-13T16:30:00Z",
+      "location": "Coventry Building Society Arena",
+      "home": "Coventry",
+      "away": "Aston Villa",
+      "firstPicker": "M",
+      "homePints": 1,
+      "awayPints": 1,
+      "homeProbability": 0.430393,
+      "drawProbability": 0.207933,
+      "awayProbability": 0.361674,
+      "homeOdds": 2.323,
+      "drawOdds": 4.809,
+      "awayOdds": 2.765,
+      "status": "awaiting",
+      "score": null,
+      "resultSource": null,
       "pintsLockedAt": "2026-12-08T14:44:54.912778Z"
     }
   ]

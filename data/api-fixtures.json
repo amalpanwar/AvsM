@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T16:05:52.280587Z",
+  "updatedAt": "2026-12-13T18:18:05.372692Z",
   "source": "football-data.org",
   "fixtures": [
     {
@@ -1714,7 +1714,7 @@
       "kickoff": "2026-12-13T16:30:00Z",
       "home": "Coventry",
       "away": "Aston Villa",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "source": "football-data.org",
       "sourceMatchId": 560687
     },
