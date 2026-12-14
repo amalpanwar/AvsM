@@ -1,6 +1,6 @@
 window.AVSM_DATA = {
-  "generatedAt": "2026-12-13T18:18:05.510463Z",
-  "predictionStartsAt": "2026-12-13T18:18:05.473824Z",
+  "generatedAt": "2026-12-14T06:29:10.097656Z",
+  "predictionStartsAt": "2026-12-14T06:29:10.050151Z",
   "oddsUpdatedAt": "2026-12-08T14:44:54.912778Z",
   "upcomingGameweek": 15,
   "sourceFiles": {
@@ -12,15 +12,15 @@ window.AVSM_DATA = {
   },
   "model": {
     "version": "recency-weighted-poisson-completed-history-v3",
-    "leagueHomeGoals": 1.5506,
-    "leagueAwayGoals": 1.2173,
+    "leagueHomeGoals": 1.5437,
+    "leagueAwayGoals": 1.2462,
     "priorSeasonMatches": 380,
-    "currentSeasonMatches": 147,
+    "currentSeasonMatches": 149,
     "priorSeasonWeight": 1.0,
     "currentSeasonWeight": 3.0,
     "recencyHalfLifeDays": 180.0,
-    "priorSeasonEffectiveWeight": 106.4218,
-    "currentSeasonEffectiveWeight": 361.3336,
+    "priorSeasonEffectiveWeight": 106.2139,
+    "currentSeasonEffectiveWeight": 366.6156,
     "neutralPriorMatches": 4.0,
     "maxGoals": 8,
     "pintThresholds": {
@@ -29,28 +29,6 @@ window.AVSM_DATA = {
     }
   },
   "fixtures": [
-    {
-      "id": "epl2026-144",
-      "season": "2026/27",
-      "gameweek": 15,
-      "sequence": 144,
-      "kickoff": "2026-12-13T19:00:00Z",
-      "location": "Selhurst Park",
-      "home": "Crystal Palace",
-      "away": "Man Utd",
-      "firstPicker": "A",
-      "homePints": 1,
-      "awayPints": 1,
-      "homeProbability": 0.377902,
-      "drawProbability": 0.231174,
-      "awayProbability": 0.390924,
-      "homeOdds": 2.646,
-      "drawOdds": 4.326,
-      "awayOdds": 2.558,
-      "status": "open",
-      "score": null,
-      "pintsLockedAt": "2026-12-08T14:44:54.912778Z"
-    },
     {
       "id": "epl2026-146",
       "season": "2026/27",
@@ -3915,9 +3893,38 @@ window.AVSM_DATA = {
       "homeOdds": 2.323,
       "drawOdds": 4.809,
       "awayOdds": 2.765,
-      "status": "awaiting",
-      "score": null,
-      "resultSource": null,
+      "status": "recorded",
+      "score": {
+        "home": 0,
+        "away": 6
+      },
+      "resultSource": "football-data.org",
+      "pintsLockedAt": "2026-12-08T14:44:54.912778Z"
+    },
+    {
+      "id": "epl2026-144",
+      "season": "2026/27",
+      "gameweek": 15,
+      "sequence": 144,
+      "kickoff": "2026-12-13T19:00:00Z",
+      "location": "Selhurst Park",
+      "home": "Crystal Palace",
+      "away": "Man Utd",
+      "firstPicker": "A",
+      "homePints": 1,
+      "awayPints": 1,
+      "homeProbability": 0.377902,
+      "drawProbability": 0.231174,
+      "awayProbability": 0.390924,
+      "homeOdds": 2.646,
+      "drawOdds": 4.326,
+      "awayOdds": 2.558,
+      "status": "recorded",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "resultSource": "football-data.org",
       "pintsLockedAt": "2026-12-08T14:44:54.912778Z"
     }
   ]

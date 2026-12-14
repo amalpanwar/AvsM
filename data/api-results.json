@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T16:05:52.278881Z",
+  "updatedAt": "2026-12-14T06:29:09.927357Z",
   "source": "football-data.org,native-stats.org",
   "results": [
     {
@@ -2273,6 +2273,38 @@
       "source": "football-data.org",
       "sourceMatchId": 560685,
       "settledAt": "2026-12-13T16:05:49.943999Z"
+    },
+    {
+      "id": "epl2026-143",
+      "season": "2026/27",
+      "gameweek": 15,
+      "sequence": 143,
+      "kickoff": "2026-12-13T16:30:00Z",
+      "home": "Coventry",
+      "away": "Aston Villa",
+      "score": {
+        "home": 0,
+        "away": 6
+      },
+      "source": "football-data.org",
+      "sourceMatchId": 560687,
+      "settledAt": "2026-12-14T06:29:07.978225Z"
+    },
+    {
+      "id": "epl2026-144",
+      "season": "2026/27",
+      "gameweek": 15,
+      "sequence": 144,
+      "kickoff": "2026-12-13T19:00:00Z",
+      "home": "Crystal Palace",
+      "away": "Man Utd",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "source": "football-data.org",
+      "sourceMatchId": 560683,
+      "settledAt": "2026-12-14T06:29:07.978225Z"
     },
     {
       "id": "epl2026-145",
