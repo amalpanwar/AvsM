@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T06:29:09.927357Z",
+  "updatedAt": "2026-12-15T02:50:20.433517Z",
   "source": "football-data.org,native-stats.org",
   "results": [
     {
@@ -2321,6 +2321,22 @@
       "source": "football-data.org",
       "sourceMatchId": 560691,
       "settledAt": "2026-12-13T02:02:32.066017Z"
+    },
+    {
+      "id": "epl2026-146",
+      "season": "2026/27",
+      "gameweek": 15,
+      "sequence": 146,
+      "kickoff": "2026-12-14T20:00:00Z",
+      "home": "Hull",
+      "away": "Spurs",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "source": "football-data.org",
+      "sourceMatchId": 560684,
+      "settledAt": "2026-12-15T02:50:18.484515Z"
     },
     {
       "id": "epl2026-147",
