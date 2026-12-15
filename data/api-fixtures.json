@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T02:50:20.434824Z",
+  "updatedAt": "2026-12-15T23:18:09.848925Z",
   "source": "football-data.org",
   "fixtures": [
     {
@@ -1750,7 +1750,7 @@
       "kickoff": "2026-12-14T20:00:00Z",
       "home": "Hull",
       "away": "Spurs",
-      "status": "FINISHED",
+      "status": "TIMED",
       "source": "football-data.org",
       "sourceMatchId": 560684
     },
