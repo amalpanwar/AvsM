@@ -1,6 +1,6 @@
 window.AVSM_DATA = {
-  "generatedAt": "2026-12-19T15:34:28.093515Z",
-  "predictionStartsAt": "2026-12-19T15:34:28.051874Z",
+  "generatedAt": "2026-12-19T19:15:16.122887Z",
+  "predictionStartsAt": "2026-12-19T19:15:16.082479Z",
   "oddsUpdatedAt": "2026-12-15T23:35:01.320107Z",
   "upcomingGameweek": 16,
   "sourceFiles": {
@@ -12,15 +12,15 @@ window.AVSM_DATA = {
   },
   "model": {
     "version": "recency-weighted-poisson-completed-history-v3",
-    "leagueHomeGoals": 1.5431,
-    "leagueAwayGoals": 1.256,
+    "leagueHomeGoals": 1.5517,
+    "leagueAwayGoals": 1.2449,
     "priorSeasonMatches": 380,
-    "currentSeasonMatches": 151,
+    "currentSeasonMatches": 154,
     "priorSeasonWeight": 1.0,
     "currentSeasonWeight": 3.0,
     "recencyHalfLifeDays": 180.0,
-    "priorSeasonEffectiveWeight": 104.0366,
-    "currentSeasonEffectiveWeight": 365.0437,
+    "priorSeasonEffectiveWeight": 103.9752,
+    "currentSeasonEffectiveWeight": 373.822,
     "neutralPriorMatches": 4.0,
     "maxGoals": 8,
     "pintThresholds": {
@@ -29,28 +29,6 @@ window.AVSM_DATA = {
     }
   },
   "fixtures": [
-    {
-      "id": "epl2026-157",
-      "season": "2026/27",
-      "gameweek": 16,
-      "sequence": 157,
-      "kickoff": "2026-12-19T17:30:00Z",
-      "location": "Anfield",
-      "home": "Liverpool",
-      "away": "Spurs",
-      "firstPicker": "M",
-      "homePints": 1,
-      "awayPints": 2,
-      "homeProbability": 0.434402,
-      "drawProbability": 0.329563,
-      "awayProbability": 0.236035,
-      "homeOdds": 2.302,
-      "drawOdds": 3.034,
-      "awayOdds": 4.237,
-      "status": "open",
-      "score": null,
-      "pintsLockedAt": "2026-12-15T23:35:01.320107Z"
-    },
     {
       "id": "epl2026-154",
       "season": "2026/27",
@@ -4107,9 +4085,12 @@ window.AVSM_DATA = {
       "homeOdds": 1.457,
       "drawOdds": 4.633,
       "awayOdds": 10.232,
-      "status": "awaiting",
-      "score": null,
-      "resultSource": null,
+      "status": "recorded",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "resultSource": "football-data.org",
       "pintsLockedAt": "2026-12-15T23:35:01.320107Z"
     },
     {
@@ -4130,9 +4111,12 @@ window.AVSM_DATA = {
       "homeOdds": 1.848,
       "drawOdds": 3.436,
       "awayOdds": 5.961,
-      "status": "awaiting",
-      "score": null,
-      "resultSource": null,
+      "status": "recorded",
+      "score": {
+        "home": 3,
+        "away": 0
+      },
+      "resultSource": "football-data.org",
       "pintsLockedAt": "2026-12-15T23:35:01.320107Z"
     },
     {
@@ -4153,6 +4137,32 @@ window.AVSM_DATA = {
       "homeOdds": 2.266,
       "drawOdds": 4.119,
       "awayOdds": 3.166,
+      "status": "recorded",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "resultSource": "football-data.org",
+      "pintsLockedAt": "2026-12-15T23:35:01.320107Z"
+    },
+    {
+      "id": "epl2026-157",
+      "season": "2026/27",
+      "gameweek": 16,
+      "sequence": 157,
+      "kickoff": "2026-12-19T17:30:00Z",
+      "location": "Anfield",
+      "home": "Liverpool",
+      "away": "Spurs",
+      "firstPicker": "M",
+      "homePints": 1,
+      "awayPints": 2,
+      "homeProbability": 0.434402,
+      "drawProbability": 0.329563,
+      "awayProbability": 0.236035,
+      "homeOdds": 2.302,
+      "drawOdds": 3.034,
+      "awayOdds": 4.237,
       "status": "awaiting",
       "score": null,
       "resultSource": null,
