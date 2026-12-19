@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T19:15:15.975452Z",
+  "updatedAt": "2026-12-19T19:51:46.945759Z",
   "source": "football-data.org",
   "fixtures": [
     {
@@ -1882,7 +1882,7 @@
       "kickoff": "2026-12-19T17:30:00Z",
       "home": "Liverpool",
       "away": "Spurs",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "source": "football-data.org",
       "sourceMatchId": 560700
     },
