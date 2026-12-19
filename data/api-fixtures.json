@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T01:28:42.682169Z",
+  "updatedAt": "2026-12-19T15:34:27.944532Z",
   "source": "football-data.org",
   "fixtures": [
     {
@@ -1810,7 +1810,7 @@
       "kickoff": "2026-12-19T15:00:00Z",
       "home": "Bournemouth",
       "away": "Coventry",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "source": "football-data.org",
       "sourceMatchId": 560698
     },
@@ -1834,7 +1834,7 @@
       "kickoff": "2026-12-19T12:30:00Z",
       "home": "Brentford",
       "away": "Newcastle",
-      "status": "TIMED",
+      "status": "FINISHED",
       "source": "football-data.org",
       "sourceMatchId": 560695
     },
@@ -1870,7 +1870,7 @@
       "kickoff": "2026-12-19T15:00:00Z",
       "home": "Leeds",
       "away": "Fulham",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "source": "football-data.org",
       "sourceMatchId": 560692
     },
@@ -1894,7 +1894,7 @@
       "kickoff": "2026-12-19T15:00:00Z",
       "home": "Man City",
       "away": "Hull",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "source": "football-data.org",
       "sourceMatchId": 560696
     },

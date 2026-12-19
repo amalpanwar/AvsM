@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T02:50:20.433517Z",
+  "updatedAt": "2026-12-19T15:34:27.942971Z",
   "source": "football-data.org,native-stats.org",
   "results": [
     {
@@ -2401,6 +2401,22 @@
       "source": "football-data.org",
       "sourceMatchId": 560682,
       "settledAt": "2026-12-13T16:05:49.943999Z"
+    },
+    {
+      "id": "epl2026-153",
+      "season": "2026/27",
+      "gameweek": 16,
+      "sequence": 153,
+      "kickoff": "2026-12-19T12:30:00Z",
+      "home": "Brentford",
+      "away": "Newcastle",
+      "score": {
+        "home": 1,
+        "away": 4
+      },
+      "source": "football-data.org",
+      "sourceMatchId": 560695,
+      "settledAt": "2026-12-19T15:34:25.981850Z"
     }
   ]
 }
