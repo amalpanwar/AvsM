@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T17:54:14.289224Z",
+  "updatedAt": "2026-12-20T18:54:04.566315Z",
   "source": "football-data.org,native-stats.org",
   "results": [
     {
@@ -2417,6 +2417,22 @@
       "source": "football-data.org",
       "sourceMatchId": 560698,
       "settledAt": "2026-12-19T19:15:11.011539Z"
+    },
+    {
+      "id": "epl2026-152",
+      "season": "2026/27",
+      "gameweek": 16,
+      "sequence": 152,
+      "kickoff": "2026-12-20T16:30:00Z",
+      "home": "Arsenal",
+      "away": "Man Utd",
+      "score": {
+        "home": 3,
+        "away": 2
+      },
+      "source": "football-data.org",
+      "sourceMatchId": 560699,
+      "settledAt": "2026-12-20T18:54:02.464475Z"
     },
     {
       "id": "epl2026-153",
