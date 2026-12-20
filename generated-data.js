@@ -1,6 +1,6 @@
 window.AVSM_DATA = {
-  "generatedAt": "2026-12-20T14:40:13.196509Z",
-  "predictionStartsAt": "2026-12-20T14:40:13.168011Z",
+  "generatedAt": "2026-12-20T17:54:14.440697Z",
+  "predictionStartsAt": "2026-12-20T17:54:14.399544Z",
   "oddsUpdatedAt": "2026-12-15T23:35:01.320107Z",
   "upcomingGameweek": 16,
   "sourceFiles": {
@@ -12,15 +12,15 @@ window.AVSM_DATA = {
   },
   "model": {
     "version": "recency-weighted-poisson-completed-history-v3",
-    "leagueHomeGoals": 1.5545,
-    "leagueAwayGoals": 1.2434,
+    "leagueHomeGoals": 1.575,
+    "leagueAwayGoals": 1.2389,
     "priorSeasonMatches": 380,
-    "currentSeasonMatches": 155,
+    "currentSeasonMatches": 158,
     "priorSeasonWeight": 1.0,
     "currentSeasonWeight": 3.0,
     "recencyHalfLifeDays": 180.0,
-    "priorSeasonEffectiveWeight": 103.6518,
-    "currentSeasonEffectiveWeight": 375.6491,
+    "priorSeasonEffectiveWeight": 103.598,
+    "currentSeasonEffectiveWeight": 384.4486,
     "neutralPriorMatches": 4.0,
     "maxGoals": 8,
     "pintThresholds": {
@@ -29,28 +29,6 @@ window.AVSM_DATA = {
     }
   },
   "fixtures": [
-    {
-      "id": "epl2026-152",
-      "season": "2026/27",
-      "gameweek": 16,
-      "sequence": 152,
-      "kickoff": "2026-12-20T16:30:00Z",
-      "location": "Emirates Stadium",
-      "home": "Arsenal",
-      "away": "Man Utd",
-      "firstPicker": "M",
-      "homePints": 1,
-      "awayPints": 3,
-      "homeProbability": 0.787169,
-      "drawProbability": 0.142439,
-      "awayProbability": 0.070392,
-      "homeOdds": 1.27,
-      "drawOdds": 7.021,
-      "awayOdds": 14.206,
-      "status": "open",
-      "score": null,
-      "pintsLockedAt": "2026-12-15T23:35:01.320107Z"
-    },
     {
       "id": "epl2026-155",
       "season": "2026/27",
@@ -4123,9 +4101,12 @@ window.AVSM_DATA = {
       "homeOdds": 1.211,
       "drawOdds": 8.611,
       "awayOdds": 17.159,
-      "status": "awaiting",
-      "score": null,
-      "resultSource": null,
+      "status": "recorded",
+      "score": {
+        "home": 4,
+        "away": 0
+      },
+      "resultSource": "football-data.org",
       "pintsLockedAt": "2026-12-15T23:35:01.320107Z"
     },
     {
@@ -4146,9 +4127,12 @@ window.AVSM_DATA = {
       "homeOdds": 2.199,
       "drawOdds": 3.157,
       "awayOdds": 4.375,
-      "status": "awaiting",
-      "score": null,
-      "resultSource": null,
+      "status": "recorded",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "resultSource": "football-data.org",
       "pintsLockedAt": "2026-12-15T23:35:01.320107Z"
     },
     {
@@ -4169,6 +4153,32 @@ window.AVSM_DATA = {
       "homeOdds": 2.618,
       "drawOdds": 3.565,
       "awayOdds": 2.963,
+      "status": "recorded",
+      "score": {
+        "home": 2,
+        "away": 2
+      },
+      "resultSource": "football-data.org",
+      "pintsLockedAt": "2026-12-15T23:35:01.320107Z"
+    },
+    {
+      "id": "epl2026-152",
+      "season": "2026/27",
+      "gameweek": 16,
+      "sequence": 152,
+      "kickoff": "2026-12-20T16:30:00Z",
+      "location": "Emirates Stadium",
+      "home": "Arsenal",
+      "away": "Man Utd",
+      "firstPicker": "M",
+      "homePints": 1,
+      "awayPints": 3,
+      "homeProbability": 0.787169,
+      "drawProbability": 0.142439,
+      "awayProbability": 0.070392,
+      "homeOdds": 1.27,
+      "drawOdds": 7.021,
+      "awayOdds": 14.206,
       "status": "awaiting",
       "score": null,
       "resultSource": null,
