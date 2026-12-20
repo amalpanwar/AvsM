@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T19:51:46.945759Z",
+  "updatedAt": "2026-12-20T14:40:13.080728Z",
   "source": "football-data.org",
   "fixtures": [
     {
@@ -1846,7 +1846,7 @@
       "kickoff": "2026-12-20T14:00:00Z",
       "home": "Brighton",
       "away": "Ipswich",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "source": "football-data.org",
       "sourceMatchId": 560693
     },
@@ -1906,7 +1906,7 @@
       "kickoff": "2026-12-20T14:00:00Z",
       "home": "Nott'm Forest",
       "away": "Everton",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "source": "football-data.org",
       "sourceMatchId": 560694
     },
@@ -1918,7 +1918,7 @@
       "kickoff": "2026-12-20T14:00:00Z",
       "home": "Sunderland",
       "away": "Crystal Palace",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "source": "football-data.org",
       "sourceMatchId": 560697
     },
