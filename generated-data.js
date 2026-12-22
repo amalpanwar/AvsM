@@ -1,7 +1,7 @@
 window.AVSM_DATA = {
-  "generatedAt": "2026-12-22T00:43:09.374023Z",
-  "predictionStartsAt": "2026-12-22T00:43:09.337499Z",
-  "oddsUpdatedAt": "2026-12-21T23:29:39.006530Z",
+  "generatedAt": "2026-12-22T10:36:40.533089Z",
+  "predictionStartsAt": "2026-12-22T10:36:40.470377Z",
+  "oddsUpdatedAt": "2026-12-22T10:36:40.470377Z",
   "upcomingGameweek": 17,
   "sourceFiles": {
     "strengths": "epl-2025-GMTStandardTime.xlsx and completed 2026/27 results",
@@ -19,8 +19,8 @@ window.AVSM_DATA = {
     "priorSeasonWeight": 1.0,
     "currentSeasonWeight": 3.0,
     "recencyHalfLifeDays": 180.0,
-    "priorSeasonEffectiveWeight": 103.087,
-    "currentSeasonEffectiveWeight": 388.5347,
+    "priorSeasonEffectiveWeight": 102.9236,
+    "currentSeasonEffectiveWeight": 387.9186,
     "neutralPriorMatches": 4.0,
     "maxGoals": 8,
     "pintThresholds": {
@@ -41,15 +41,15 @@ window.AVSM_DATA = {
       "firstPicker": "A",
       "homePints": 1,
       "awayPints": 1,
-      "homeProbability": 0.39407,
-      "drawProbability": 0.288788,
-      "awayProbability": 0.317143,
+      "homeProbability": 0.394083,
+      "drawProbability": 0.288775,
+      "awayProbability": 0.317141,
       "homeOdds": 2.538,
       "drawOdds": 3.463,
       "awayOdds": 3.153,
       "status": "open",
       "score": null,
-      "pintsLockedAt": "2026-12-21T23:29:39.006530Z"
+      "pintsLockedAt": "2026-12-22T10:36:40.470377Z"
     },
     {
       "id": "epl2026-164",
@@ -63,15 +63,15 @@ window.AVSM_DATA = {
       "firstPicker": "M",
       "homePints": 1,
       "awayPints": 2,
-      "homeProbability": 0.521353,
-      "drawProbability": 0.242788,
-      "awayProbability": 0.235859,
+      "homeProbability": 0.521335,
+      "drawProbability": 0.24279,
+      "awayProbability": 0.235875,
       "homeOdds": 1.918,
       "drawOdds": 4.119,
       "awayOdds": 4.24,
       "status": "open",
       "score": null,
-      "pintsLockedAt": "2026-12-21T23:29:39.006530Z"
+      "pintsLockedAt": "2026-12-22T10:36:40.470377Z"
     },
     {
       "id": "epl2026-165",
@@ -85,15 +85,15 @@ window.AVSM_DATA = {
       "firstPicker": "A",
       "homePints": 2,
       "awayPints": 1,
-      "homeProbability": 0.228622,
-      "drawProbability": 0.273167,
-      "awayProbability": 0.49821,
-      "homeOdds": 4.374,
+      "homeProbability": 0.228673,
+      "drawProbability": 0.273169,
+      "awayProbability": 0.498158,
+      "homeOdds": 4.373,
       "drawOdds": 3.661,
       "awayOdds": 2.007,
       "status": "open",
       "score": null,
-      "pintsLockedAt": "2026-12-21T23:29:39.006530Z"
+      "pintsLockedAt": "2026-12-22T10:36:40.470377Z"
     },
     {
       "id": "epl2026-167",
@@ -107,15 +107,15 @@ window.AVSM_DATA = {
       "firstPicker": "M",
       "homePints": 3,
       "awayPints": 1,
-      "homeProbability": 0.162821,
-      "drawProbability": 0.201123,
-      "awayProbability": 0.636056,
-      "homeOdds": 6.142,
-      "drawOdds": 4.972,
+      "homeProbability": 0.162888,
+      "drawProbability": 0.201157,
+      "awayProbability": 0.635956,
+      "homeOdds": 6.139,
+      "drawOdds": 4.971,
       "awayOdds": 1.572,
       "status": "open",
       "score": null,
-      "pintsLockedAt": "2026-12-21T23:29:39.006530Z"
+      "pintsLockedAt": "2026-12-22T10:36:40.470377Z"
     },
     {
       "id": "epl2026-170",
@@ -129,15 +129,15 @@ window.AVSM_DATA = {
       "firstPicker": "A",
       "homePints": 1,
       "awayPints": 1,
-      "homeProbability": 0.44025,
-      "drawProbability": 0.234448,
-      "awayProbability": 0.325302,
+      "homeProbability": 0.440252,
+      "drawProbability": 0.234451,
+      "awayProbability": 0.325296,
       "homeOdds": 2.271,
       "drawOdds": 4.265,
       "awayOdds": 3.074,
       "status": "open",
       "score": null,
-      "pintsLockedAt": "2026-12-21T23:29:39.006530Z"
+      "pintsLockedAt": "2026-12-22T10:36:40.470377Z"
     },
     {
       "id": "epl2026-166",
@@ -151,15 +151,15 @@ window.AVSM_DATA = {
       "firstPicker": "M",
       "homePints": 1,
       "awayPints": 2,
-      "homeProbability": 0.449574,
-      "drawProbability": 0.274632,
-      "awayProbability": 0.275794,
+      "homeProbability": 0.449566,
+      "drawProbability": 0.274622,
+      "awayProbability": 0.275812,
       "homeOdds": 2.224,
       "drawOdds": 3.641,
       "awayOdds": 3.626,
       "status": "open",
       "score": null,
-      "pintsLockedAt": "2026-12-21T23:29:39.006530Z"
+      "pintsLockedAt": "2026-12-22T10:36:40.470377Z"
     },
     {
       "id": "epl2026-169",
@@ -173,15 +173,15 @@ window.AVSM_DATA = {
       "firstPicker": "A",
       "homePints": 2,
       "awayPints": 1,
-      "homeProbability": 0.24101,
-      "drawProbability": 0.227128,
-      "awayProbability": 0.531862,
-      "homeOdds": 4.149,
+      "homeProbability": 0.241058,
+      "drawProbability": 0.227142,
+      "awayProbability": 0.531799,
+      "homeOdds": 4.148,
       "drawOdds": 4.403,
       "awayOdds": 1.88,
       "status": "open",
       "score": null,
-      "pintsLockedAt": "2026-12-21T23:29:39.006530Z"
+      "pintsLockedAt": "2026-12-22T10:36:40.470377Z"
     },
     {
       "id": "epl2026-162",
@@ -195,15 +195,15 @@ window.AVSM_DATA = {
       "firstPicker": "M",
       "homePints": 2,
       "awayPints": 1,
-      "homeProbability": 0.286707,
-      "drawProbability": 0.191019,
-      "awayProbability": 0.522274,
-      "homeOdds": 3.488,
+      "homeProbability": 0.286752,
+      "drawProbability": 0.191039,
+      "awayProbability": 0.522209,
+      "homeOdds": 3.487,
       "drawOdds": 5.235,
       "awayOdds": 1.915,
       "status": "open",
       "score": null,
-      "pintsLockedAt": "2026-12-21T23:29:39.006530Z"
+      "pintsLockedAt": "2026-12-22T10:36:40.470377Z"
     },
     {
       "id": "epl2026-168",
@@ -217,15 +217,15 @@ window.AVSM_DATA = {
       "firstPicker": "A",
       "homePints": 1,
       "awayPints": 1,
-      "homeProbability": 0.398466,
-      "drawProbability": 0.210042,
-      "awayProbability": 0.391491,
+      "homeProbability": 0.398478,
+      "drawProbability": 0.210051,
+      "awayProbability": 0.391471,
       "homeOdds": 2.51,
       "drawOdds": 4.761,
       "awayOdds": 2.554,
       "status": "open",
       "score": null,
-      "pintsLockedAt": "2026-12-21T23:29:39.006530Z"
+      "pintsLockedAt": "2026-12-22T10:36:40.470377Z"
     },
     {
       "id": "epl2026-163",
@@ -239,15 +239,15 @@ window.AVSM_DATA = {
       "firstPicker": "M",
       "homePints": 3,
       "awayPints": 1,
-      "homeProbability": 0.171294,
-      "drawProbability": 0.214096,
-      "awayProbability": 0.61461,
-      "homeOdds": 5.838,
-      "drawOdds": 4.671,
+      "homeProbability": 0.17135,
+      "drawProbability": 0.214119,
+      "awayProbability": 0.614531,
+      "homeOdds": 5.836,
+      "drawOdds": 4.67,
       "awayOdds": 1.627,
       "status": "open",
       "score": null,
-      "pintsLockedAt": "2026-12-21T23:29:39.006530Z"
+      "pintsLockedAt": "2026-12-22T10:36:40.470377Z"
     }
   ],
   "recordedResults": [
