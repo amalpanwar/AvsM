@@ -1,6 +1,6 @@
 window.AVSM_DATA = {
-  "generatedAt": "2026-12-26T15:21:23.669476Z",
-  "predictionStartsAt": "2026-12-26T15:21:23.639764Z",
+  "generatedAt": "2026-12-26T19:39:15.631865Z",
+  "predictionStartsAt": "2026-12-26T19:39:15.593857Z",
   "oddsUpdatedAt": "2026-12-22T10:36:40.470377Z",
   "upcomingGameweek": 17,
   "sourceFiles": {
@@ -12,15 +12,15 @@ window.AVSM_DATA = {
   },
   "model": {
     "version": "recency-weighted-poisson-completed-history-v3",
-    "leagueHomeGoals": 1.5766,
-    "leagueAwayGoals": 1.2405,
+    "leagueHomeGoals": 1.5414,
+    "leagueAwayGoals": 1.2452,
     "priorSeasonMatches": 380,
-    "currentSeasonMatches": 161,
+    "currentSeasonMatches": 166,
     "priorSeasonWeight": 1.0,
     "currentSeasonWeight": 3.0,
     "recencyHalfLifeDays": 180.0,
-    "priorSeasonEffectiveWeight": 101.2732,
-    "currentSeasonEffectiveWeight": 384.697,
+    "priorSeasonEffectiveWeight": 101.2034,
+    "currentSeasonEffectiveWeight": 399.4218,
     "neutralPriorMatches": 4.0,
     "maxGoals": 8,
     "pintThresholds": {
@@ -29,28 +29,6 @@ window.AVSM_DATA = {
     }
   },
   "fixtures": [
-    {
-      "id": "epl2026-166",
-      "season": "2026/27",
-      "gameweek": 17,
-      "sequence": 166,
-      "kickoff": "2026-12-26T17:30:00Z",
-      "location": "MKM Stadium",
-      "home": "Hull",
-      "away": "Liverpool",
-      "firstPicker": "M",
-      "homePints": 1,
-      "awayPints": 2,
-      "homeProbability": 0.449566,
-      "drawProbability": 0.274622,
-      "awayProbability": 0.275812,
-      "homeOdds": 2.224,
-      "drawOdds": 3.641,
-      "awayOdds": 3.626,
-      "status": "open",
-      "score": null,
-      "pintsLockedAt": "2026-12-22T10:36:40.470377Z"
-    },
     {
       "id": "epl2026-169",
       "season": "2026/27",
@@ -4345,9 +4323,12 @@ window.AVSM_DATA = {
       "homeOdds": 1.918,
       "drawOdds": 4.119,
       "awayOdds": 4.24,
-      "status": "awaiting",
-      "score": null,
-      "resultSource": null,
+      "status": "recorded",
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "resultSource": "football-data.org",
       "pintsLockedAt": "2026-12-22T10:36:40.470377Z"
     },
     {
@@ -4368,9 +4349,12 @@ window.AVSM_DATA = {
       "homeOdds": 4.373,
       "drawOdds": 3.661,
       "awayOdds": 2.007,
-      "status": "awaiting",
-      "score": null,
-      "resultSource": null,
+      "status": "recorded",
+      "score": {
+        "home": 0,
+        "away": 4
+      },
+      "resultSource": "football-data.org",
       "pintsLockedAt": "2026-12-22T10:36:40.470377Z"
     },
     {
@@ -4391,9 +4375,12 @@ window.AVSM_DATA = {
       "homeOdds": 6.139,
       "drawOdds": 4.971,
       "awayOdds": 1.572,
-      "status": "awaiting",
-      "score": null,
-      "resultSource": null,
+      "status": "recorded",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "resultSource": "football-data.org",
       "pintsLockedAt": "2026-12-22T10:36:40.470377Z"
     },
     {
@@ -4414,9 +4401,38 @@ window.AVSM_DATA = {
       "homeOdds": 2.271,
       "drawOdds": 4.265,
       "awayOdds": 3.074,
-      "status": "awaiting",
-      "score": null,
-      "resultSource": null,
+      "status": "recorded",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "resultSource": "football-data.org",
+      "pintsLockedAt": "2026-12-22T10:36:40.470377Z"
+    },
+    {
+      "id": "epl2026-166",
+      "season": "2026/27",
+      "gameweek": 17,
+      "sequence": 166,
+      "kickoff": "2026-12-26T17:30:00Z",
+      "location": "MKM Stadium",
+      "home": "Hull",
+      "away": "Liverpool",
+      "firstPicker": "M",
+      "homePints": 1,
+      "awayPints": 2,
+      "homeProbability": 0.449566,
+      "drawProbability": 0.274622,
+      "awayProbability": 0.275812,
+      "homeOdds": 2.224,
+      "drawOdds": 3.641,
+      "awayOdds": 3.626,
+      "status": "recorded",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "resultSource": "football-data.org",
       "pintsLockedAt": "2026-12-22T10:36:40.470377Z"
     }
   ]

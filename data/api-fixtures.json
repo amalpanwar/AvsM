@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T15:21:23.560835Z",
+  "updatedAt": "2026-12-26T19:39:15.493933Z",
   "source": "football-data.org",
   "fixtures": [
     {
@@ -1966,7 +1966,7 @@
       "kickoff": "2026-12-26T15:00:00Z",
       "home": "Everton",
       "away": "Sunderland",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "source": "football-data.org",
       "sourceMatchId": 560705
     },
@@ -1978,7 +1978,7 @@
       "kickoff": "2026-12-26T15:00:00Z",
       "home": "Fulham",
       "away": "Brighton",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "source": "football-data.org",
       "sourceMatchId": 560708
     },
@@ -1990,7 +1990,7 @@
       "kickoff": "2026-12-26T17:30:00Z",
       "home": "Hull",
       "away": "Liverpool",
-      "status": "TIMED",
+      "status": "FINISHED",
       "source": "football-data.org",
       "sourceMatchId": 560710
     },
@@ -2002,7 +2002,7 @@
       "kickoff": "2026-12-26T15:00:00Z",
       "home": "Ipswich",
       "away": "Brentford",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "source": "football-data.org",
       "sourceMatchId": 560711
     },
@@ -2038,7 +2038,7 @@
       "kickoff": "2026-12-26T15:00:00Z",
       "home": "Spurs",
       "away": "Bournemouth",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "source": "football-data.org",
       "sourceMatchId": 560709
     },

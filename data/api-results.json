@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T15:21:23.559593Z",
+  "updatedAt": "2026-12-26T19:39:15.492378Z",
   "source": "football-data.org,native-stats.org",
   "results": [
     {
@@ -2577,6 +2577,86 @@
       "source": "football-data.org",
       "sourceMatchId": 560702,
       "settledAt": "2026-12-26T15:21:18.982469Z"
+    },
+    {
+      "id": "epl2026-164",
+      "season": "2026/27",
+      "gameweek": 17,
+      "sequence": 164,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Everton",
+      "away": "Sunderland",
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "source": "football-data.org",
+      "sourceMatchId": 560705,
+      "settledAt": "2026-12-26T19:39:13.768062Z"
+    },
+    {
+      "id": "epl2026-165",
+      "season": "2026/27",
+      "gameweek": 17,
+      "sequence": 165,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Fulham",
+      "away": "Brighton",
+      "score": {
+        "home": 0,
+        "away": 4
+      },
+      "source": "football-data.org",
+      "sourceMatchId": 560708,
+      "settledAt": "2026-12-26T19:39:13.768062Z"
+    },
+    {
+      "id": "epl2026-166",
+      "season": "2026/27",
+      "gameweek": 17,
+      "sequence": 166,
+      "kickoff": "2026-12-26T17:30:00Z",
+      "home": "Hull",
+      "away": "Liverpool",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "source": "football-data.org",
+      "sourceMatchId": 560710,
+      "settledAt": "2026-12-26T19:39:13.768062Z"
+    },
+    {
+      "id": "epl2026-167",
+      "season": "2026/27",
+      "gameweek": 17,
+      "sequence": 167,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Ipswich",
+      "away": "Brentford",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "source": "football-data.org",
+      "sourceMatchId": 560711,
+      "settledAt": "2026-12-26T19:39:13.768062Z"
+    },
+    {
+      "id": "epl2026-170",
+      "season": "2026/27",
+      "gameweek": 17,
+      "sequence": 170,
+      "kickoff": "2026-12-26T15:00:00Z",
+      "home": "Spurs",
+      "away": "Bournemouth",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "source": "football-data.org",
+      "sourceMatchId": 560709,
+      "settledAt": "2026-12-26T19:39:13.768062Z"
     }
   ]
 }
