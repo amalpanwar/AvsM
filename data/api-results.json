@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T19:39:15.492378Z",
+  "updatedAt": "2026-12-26T23:07:14.824332Z",
   "source": "football-data.org,native-stats.org",
   "results": [
     {
@@ -2641,6 +2641,22 @@
       "source": "football-data.org",
       "sourceMatchId": 560711,
       "settledAt": "2026-12-26T19:39:13.768062Z"
+    },
+    {
+      "id": "epl2026-169",
+      "season": "2026/27",
+      "gameweek": 17,
+      "sequence": 169,
+      "kickoff": "2026-12-26T20:00:00Z",
+      "home": "Newcastle",
+      "away": "Man City",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "source": "football-data.org",
+      "sourceMatchId": 560707,
+      "settledAt": "2026-12-26T23:07:13.082293Z"
     },
     {
       "id": "epl2026-170",

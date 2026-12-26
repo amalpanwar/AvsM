@@ -1,6 +1,6 @@
 window.AVSM_DATA = {
-  "generatedAt": "2026-12-26T19:39:15.631865Z",
-  "predictionStartsAt": "2026-12-26T19:39:15.593857Z",
+  "generatedAt": "2026-12-26T23:07:14.948044Z",
+  "predictionStartsAt": "2026-12-26T23:07:14.919528Z",
   "oddsUpdatedAt": "2026-12-22T10:36:40.470377Z",
   "upcomingGameweek": 17,
   "sourceFiles": {
@@ -12,15 +12,15 @@ window.AVSM_DATA = {
   },
   "model": {
     "version": "recency-weighted-poisson-completed-history-v3",
-    "leagueHomeGoals": 1.5414,
-    "leagueAwayGoals": 1.2452,
+    "leagueHomeGoals": 1.5382,
+    "leagueAwayGoals": 1.2497,
     "priorSeasonMatches": 380,
-    "currentSeasonMatches": 166,
+    "currentSeasonMatches": 167,
     "priorSeasonWeight": 1.0,
     "currentSeasonWeight": 3.0,
     "recencyHalfLifeDays": 180.0,
-    "priorSeasonEffectiveWeight": 101.2034,
-    "currentSeasonEffectiveWeight": 399.4218,
+    "priorSeasonEffectiveWeight": 101.1471,
+    "currentSeasonEffectiveWeight": 402.1982,
     "neutralPriorMatches": 4.0,
     "maxGoals": 8,
     "pintThresholds": {
@@ -29,28 +29,6 @@ window.AVSM_DATA = {
     }
   },
   "fixtures": [
-    {
-      "id": "epl2026-169",
-      "season": "2026/27",
-      "gameweek": 17,
-      "sequence": 169,
-      "kickoff": "2026-12-26T20:00:00Z",
-      "location": "St. James' Park",
-      "home": "Newcastle",
-      "away": "Man City",
-      "firstPicker": "A",
-      "homePints": 2,
-      "awayPints": 1,
-      "homeProbability": 0.241058,
-      "drawProbability": 0.227142,
-      "awayProbability": 0.531799,
-      "homeOdds": 4.148,
-      "drawOdds": 4.403,
-      "awayOdds": 1.88,
-      "status": "open",
-      "score": null,
-      "pintsLockedAt": "2026-12-22T10:36:40.470377Z"
-    },
     {
       "id": "epl2026-162",
       "season": "2026/27",
@@ -4431,6 +4409,32 @@ window.AVSM_DATA = {
       "score": {
         "home": 1,
         "away": 1
+      },
+      "resultSource": "football-data.org",
+      "pintsLockedAt": "2026-12-22T10:36:40.470377Z"
+    },
+    {
+      "id": "epl2026-169",
+      "season": "2026/27",
+      "gameweek": 17,
+      "sequence": 169,
+      "kickoff": "2026-12-26T20:00:00Z",
+      "location": "St. James' Park",
+      "home": "Newcastle",
+      "away": "Man City",
+      "firstPicker": "A",
+      "homePints": 2,
+      "awayPints": 1,
+      "homeProbability": 0.241058,
+      "drawProbability": 0.227142,
+      "awayProbability": 0.531799,
+      "homeOdds": 4.148,
+      "drawOdds": 4.403,
+      "awayOdds": 1.88,
+      "status": "recorded",
+      "score": {
+        "home": 1,
+        "away": 2
       },
       "resultSource": "football-data.org",
       "pintsLockedAt": "2026-12-22T10:36:40.470377Z"
