@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T23:29:38.881413Z",
+  "updatedAt": "2026-12-26T15:21:23.559593Z",
   "source": "football-data.org,native-stats.org",
   "results": [
     {
@@ -2561,6 +2561,22 @@
       "source": "football-data.org",
       "sourceMatchId": 560697,
       "settledAt": "2026-12-20T17:54:12.576102Z"
+    },
+    {
+      "id": "epl2026-161",
+      "season": "2026/27",
+      "gameweek": 17,
+      "sequence": 161,
+      "kickoff": "2026-12-26T12:30:00Z",
+      "home": "Aston Villa",
+      "away": "Leeds",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "source": "football-data.org",
+      "sourceMatchId": 560702,
+      "settledAt": "2026-12-26T15:21:18.982469Z"
     }
   ]
 }
