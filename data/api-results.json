@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T23:07:14.824332Z",
+  "updatedAt": "2026-12-27T16:40:05.532526Z",
   "source": "football-data.org,native-stats.org",
   "results": [
     {
@@ -2577,6 +2577,22 @@
       "source": "football-data.org",
       "sourceMatchId": 560702,
       "settledAt": "2026-12-26T15:21:18.982469Z"
+    },
+    {
+      "id": "epl2026-162",
+      "season": "2026/27",
+      "gameweek": 17,
+      "sequence": 162,
+      "kickoff": "2026-12-27T14:00:00Z",
+      "home": "Coventry",
+      "away": "Chelsea",
+      "score": {
+        "home": 1,
+        "away": 3
+      },
+      "source": "football-data.org",
+      "sourceMatchId": 560706,
+      "settledAt": "2026-12-27T16:40:03.393687Z"
     },
     {
       "id": "epl2026-164",

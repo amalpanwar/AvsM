@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T23:07:14.840854Z",
+  "updatedAt": "2026-12-27T16:40:05.534058Z",
   "source": "football-data.org",
   "fixtures": [
     {
@@ -1942,7 +1942,7 @@
       "kickoff": "2026-12-27T14:00:00Z",
       "home": "Coventry",
       "away": "Chelsea",
-      "status": "TIMED",
+      "status": "FINISHED",
       "source": "football-data.org",
       "sourceMatchId": 560706
     },
@@ -2014,7 +2014,7 @@
       "kickoff": "2026-12-27T16:30:00Z",
       "home": "Man Utd",
       "away": "Nott'm Forest",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "source": "football-data.org",
       "sourceMatchId": 560703
     },
