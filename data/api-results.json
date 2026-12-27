@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T16:40:05.532526Z",
+  "updatedAt": "2026-12-27T21:06:04.872850Z",
   "source": "football-data.org,native-stats.org",
   "results": [
     {
@@ -2595,6 +2595,22 @@
       "settledAt": "2026-12-27T16:40:03.393687Z"
     },
     {
+      "id": "epl2026-163",
+      "season": "2026/27",
+      "gameweek": 17,
+      "sequence": 163,
+      "kickoff": "2026-12-27T19:00:00Z",
+      "home": "Crystal Palace",
+      "away": "Arsenal",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "source": "football-data.org",
+      "sourceMatchId": 560704,
+      "settledAt": "2026-12-27T21:06:02.450803Z"
+    },
+    {
       "id": "epl2026-164",
       "season": "2026/27",
       "gameweek": 17,
@@ -2657,6 +2673,22 @@
       "source": "football-data.org",
       "sourceMatchId": 560711,
       "settledAt": "2026-12-26T19:39:13.768062Z"
+    },
+    {
+      "id": "epl2026-168",
+      "season": "2026/27",
+      "gameweek": 17,
+      "sequence": 168,
+      "kickoff": "2026-12-27T16:30:00Z",
+      "home": "Man Utd",
+      "away": "Nott'm Forest",
+      "score": {
+        "home": 2,
+        "away": 0
+      },
+      "source": "football-data.org",
+      "sourceMatchId": 560703,
+      "settledAt": "2026-12-27T21:06:02.450803Z"
     },
     {
       "id": "epl2026-169",
