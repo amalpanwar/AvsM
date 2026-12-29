@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T21:06:04.872850Z",
+  "updatedAt": "2026-12-29T23:43:54.180475Z",
   "source": "football-data.org,native-stats.org",
   "results": [
     {
@@ -2721,6 +2721,54 @@
       "source": "football-data.org",
       "sourceMatchId": 560709,
       "settledAt": "2026-12-26T19:39:13.768062Z"
+    },
+    {
+      "id": "epl2026-174",
+      "season": "2026/27",
+      "gameweek": 18,
+      "sequence": 174,
+      "kickoff": "2026-12-29T20:15:00Z",
+      "home": "Everton",
+      "away": "Man City",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "source": "football-data.org",
+      "sourceMatchId": 560720,
+      "settledAt": "2026-12-29T23:43:52.669149Z"
+    },
+    {
+      "id": "epl2026-176",
+      "season": "2026/27",
+      "gameweek": 18,
+      "sequence": 176,
+      "kickoff": "2026-12-29T19:30:00Z",
+      "home": "Hull",
+      "away": "Leeds",
+      "score": {
+        "home": 0,
+        "away": 5
+      },
+      "source": "football-data.org",
+      "sourceMatchId": 560716,
+      "settledAt": "2026-12-29T23:43:52.669149Z"
+    },
+    {
+      "id": "epl2026-180",
+      "season": "2026/27",
+      "gameweek": 18,
+      "sequence": 180,
+      "kickoff": "2026-12-29T19:30:00Z",
+      "home": "Spurs",
+      "away": "Brighton",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "source": "football-data.org",
+      "sourceMatchId": 560719,
+      "settledAt": "2026-12-29T23:43:52.669149Z"
     }
   ]
 }
