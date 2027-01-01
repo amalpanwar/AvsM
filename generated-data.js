@@ -1,6 +1,6 @@
 window.AVSM_DATA = {
-  "generatedAt": "2026-12-31T00:09:41.646003Z",
-  "predictionStartsAt": "2026-12-31T00:09:41.610393Z",
+  "generatedAt": "2027-01-01T20:19:17.082389Z",
+  "predictionStartsAt": "2027-01-01T20:19:17.044643Z",
   "oddsUpdatedAt": "2026-12-30T21:09:46.136277Z",
   "upcomingGameweek": 19,
   "sourceFiles": {
@@ -19,8 +19,8 @@ window.AVSM_DATA = {
     "priorSeasonWeight": 1.0,
     "currentSeasonWeight": 3.0,
     "recencyHalfLifeDays": 180.0,
-    "priorSeasonEffectiveWeight": 99.5844,
-    "currentSeasonEffectiveWeight": 434.8142,
+    "priorSeasonEffectiveWeight": 98.8813,
+    "currentSeasonEffectiveWeight": 431.7442,
     "neutralPriorMatches": 4.0,
     "maxGoals": 8,
     "pintThresholds": {
@@ -29,28 +29,6 @@ window.AVSM_DATA = {
     }
   },
   "fixtures": [
-    {
-      "id": "epl2026-186",
-      "season": "2026/27",
-      "gameweek": 19,
-      "sequence": 186,
-      "kickoff": "2027-01-01T20:00:00Z",
-      "location": "Elland Road",
-      "home": "Leeds",
-      "away": "Everton",
-      "firstPicker": "A",
-      "homePints": 1,
-      "awayPints": 3,
-      "homeProbability": 0.726158,
-      "drawProbability": 0.19139,
-      "awayProbability": 0.082452,
-      "homeOdds": 1.377,
-      "drawOdds": 5.225,
-      "awayOdds": 12.128,
-      "status": "open",
-      "score": null,
-      "pintsLockedAt": "2026-12-30T21:09:46.136277Z"
-    },
     {
       "id": "epl2026-184",
       "season": "2026/27",
@@ -4930,6 +4908,29 @@ window.AVSM_DATA = {
       },
       "resultSource": "football-data.org",
       "pintsLockedAt": "2026-12-29T11:26:43.917660Z"
+    },
+    {
+      "id": "epl2026-186",
+      "season": "2026/27",
+      "gameweek": 19,
+      "sequence": 186,
+      "kickoff": "2027-01-01T20:00:00Z",
+      "location": "Elland Road",
+      "home": "Leeds",
+      "away": "Everton",
+      "firstPicker": "A",
+      "homePints": 1,
+      "awayPints": 3,
+      "homeProbability": 0.726158,
+      "drawProbability": 0.19139,
+      "awayProbability": 0.082452,
+      "homeOdds": 1.377,
+      "drawOdds": 5.225,
+      "awayOdds": 12.128,
+      "status": "awaiting",
+      "score": null,
+      "resultSource": null,
+      "pintsLockedAt": "2026-12-30T21:09:46.136277Z"
     }
   ]
 };
