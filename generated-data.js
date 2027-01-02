@@ -1,6 +1,6 @@
 window.AVSM_DATA = {
-  "generatedAt": "2027-01-02T01:29:12.775878Z",
-  "predictionStartsAt": "2027-01-02T01:29:12.727124Z",
+  "generatedAt": "2027-01-02T14:05:58.372812Z",
+  "predictionStartsAt": "2027-01-02T14:05:58.335496Z",
   "oddsUpdatedAt": "2026-12-30T21:09:46.136277Z",
   "upcomingGameweek": 19,
   "sourceFiles": {
@@ -19,8 +19,8 @@ window.AVSM_DATA = {
     "priorSeasonWeight": 1.0,
     "currentSeasonWeight": 3.0,
     "recencyHalfLifeDays": 180.0,
-    "priorSeasonEffectiveWeight": 98.7994,
-    "currentSeasonEffectiveWeight": 434.3839,
+    "priorSeasonEffectiveWeight": 98.5997,
+    "currentSeasonEffectiveWeight": 433.5057,
     "neutralPriorMatches": 4.0,
     "maxGoals": 8,
     "pintThresholds": {
@@ -29,28 +29,6 @@ window.AVSM_DATA = {
     }
   },
   "fixtures": [
-    {
-      "id": "epl2026-184",
-      "season": "2026/27",
-      "gameweek": 19,
-      "sequence": 184,
-      "kickoff": "2027-01-02T12:30:00Z",
-      "location": "American Express Stadium",
-      "home": "Brighton",
-      "away": "Man Utd",
-      "firstPicker": "M",
-      "homePints": 1,
-      "awayPints": 3,
-      "homeProbability": 0.846594,
-      "drawProbability": 0.108475,
-      "awayProbability": 0.044931,
-      "homeOdds": 1.181,
-      "drawOdds": 9.219,
-      "awayOdds": 22.256,
-      "status": "open",
-      "score": null,
-      "pintsLockedAt": "2026-12-30T21:09:46.136277Z"
-    },
     {
       "id": "epl2026-182",
       "season": "2026/27",
@@ -4933,6 +4911,29 @@ window.AVSM_DATA = {
         "away": 1
       },
       "resultSource": "football-data.org",
+      "pintsLockedAt": "2026-12-30T21:09:46.136277Z"
+    },
+    {
+      "id": "epl2026-184",
+      "season": "2026/27",
+      "gameweek": 19,
+      "sequence": 184,
+      "kickoff": "2027-01-02T12:30:00Z",
+      "location": "American Express Stadium",
+      "home": "Brighton",
+      "away": "Man Utd",
+      "firstPicker": "M",
+      "homePints": 1,
+      "awayPints": 3,
+      "homeProbability": 0.846594,
+      "drawProbability": 0.108475,
+      "awayProbability": 0.044931,
+      "homeOdds": 1.181,
+      "drawOdds": 9.219,
+      "awayOdds": 22.256,
+      "status": "awaiting",
+      "score": null,
+      "resultSource": null,
       "pintsLockedAt": "2026-12-30T21:09:46.136277Z"
     }
   ]
