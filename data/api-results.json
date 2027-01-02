@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T01:29:12.604316Z",
+  "updatedAt": "2027-01-02T15:41:45.987364Z",
   "source": "football-data.org,native-stats.org",
   "results": [
     {
@@ -2881,6 +2881,22 @@
       "source": "football-data.org",
       "sourceMatchId": 560719,
       "settledAt": "2026-12-29T23:43:52.669149Z"
+    },
+    {
+      "id": "epl2026-184",
+      "season": "2026/27",
+      "gameweek": 19,
+      "sequence": 184,
+      "kickoff": "2027-01-02T12:30:00Z",
+      "home": "Brighton",
+      "away": "Man Utd",
+      "score": {
+        "home": 4,
+        "away": 2
+      },
+      "source": "football-data.org",
+      "sourceMatchId": 560730,
+      "settledAt": "2027-01-02T15:41:40.210300Z"
     },
     {
       "id": "epl2026-186",

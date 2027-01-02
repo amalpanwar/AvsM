@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T01:29:12.606308Z",
+  "updatedAt": "2027-01-02T15:41:45.988719Z",
   "source": "football-data.org",
   "fixtures": [
     {
@@ -2182,7 +2182,7 @@
       "kickoff": "2027-01-02T15:00:00Z",
       "home": "Arsenal",
       "away": "Ipswich",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "source": "football-data.org",
       "sourceMatchId": 560725
     },
@@ -2194,7 +2194,7 @@
       "kickoff": "2027-01-02T15:00:00Z",
       "home": "Brentford",
       "away": "Crystal Palace",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "source": "football-data.org",
       "sourceMatchId": 560723
     },
@@ -2206,7 +2206,7 @@
       "kickoff": "2027-01-02T12:30:00Z",
       "home": "Brighton",
       "away": "Man Utd",
-      "status": "TIMED",
+      "status": "FINISHED",
       "source": "football-data.org",
       "sourceMatchId": 560730
     },
@@ -2242,7 +2242,7 @@
       "kickoff": "2027-01-02T15:00:00Z",
       "home": "Liverpool",
       "away": "Coventry",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "source": "football-data.org",
       "sourceMatchId": 560727
     },
@@ -2266,7 +2266,7 @@
       "kickoff": "2027-01-02T15:00:00Z",
       "home": "Nott'm Forest",
       "away": "Fulham",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "source": "football-data.org",
       "sourceMatchId": 560729
     },
@@ -2278,7 +2278,7 @@
       "kickoff": "2027-01-02T15:00:00Z",
       "home": "Sunderland",
       "away": "Hull",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "source": "football-data.org",
       "sourceMatchId": 560726
     },
