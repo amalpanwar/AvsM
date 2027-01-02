@@ -1,6 +1,6 @@
 window.AVSM_DATA = {
-  "generatedAt": "2027-01-01T20:19:17.082389Z",
-  "predictionStartsAt": "2027-01-01T20:19:17.044643Z",
+  "generatedAt": "2027-01-02T01:29:12.775878Z",
+  "predictionStartsAt": "2027-01-02T01:29:12.727124Z",
   "oddsUpdatedAt": "2026-12-30T21:09:46.136277Z",
   "upcomingGameweek": 19,
   "sourceFiles": {
@@ -12,15 +12,15 @@ window.AVSM_DATA = {
   },
   "model": {
     "version": "recency-weighted-poisson-completed-history-v3",
-    "leagueHomeGoals": 1.499,
-    "leagueAwayGoals": 1.3156,
+    "leagueHomeGoals": 1.5075,
+    "leagueAwayGoals": 1.3138,
     "priorSeasonMatches": 380,
-    "currentSeasonMatches": 180,
+    "currentSeasonMatches": 181,
     "priorSeasonWeight": 1.0,
     "currentSeasonWeight": 3.0,
     "recencyHalfLifeDays": 180.0,
-    "priorSeasonEffectiveWeight": 98.8813,
-    "currentSeasonEffectiveWeight": 431.7442,
+    "priorSeasonEffectiveWeight": 98.7994,
+    "currentSeasonEffectiveWeight": 434.3839,
     "neutralPriorMatches": 4.0,
     "maxGoals": 8,
     "pintThresholds": {
@@ -4927,9 +4927,12 @@ window.AVSM_DATA = {
       "homeOdds": 1.377,
       "drawOdds": 5.225,
       "awayOdds": 12.128,
-      "status": "awaiting",
-      "score": null,
-      "resultSource": null,
+      "status": "recorded",
+      "score": {
+        "home": 3,
+        "away": 1
+      },
+      "resultSource": "football-data.org",
       "pintsLockedAt": "2026-12-30T21:09:46.136277Z"
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T00:09:41.517356Z",
+  "updatedAt": "2027-01-02T01:29:12.606308Z",
   "source": "football-data.org",
   "fixtures": [
     {
@@ -2230,7 +2230,7 @@
       "kickoff": "2027-01-01T20:00:00Z",
       "home": "Leeds",
       "away": "Everton",
-      "status": "TIMED",
+      "status": "FINISHED",
       "source": "football-data.org",
       "sourceMatchId": 560724
     },
